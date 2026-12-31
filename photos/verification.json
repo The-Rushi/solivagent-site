@@ -1,0 +1,738 @@
+{
+  "checkedAt": "2026-12-29T13:33:47.425385+00:00",
+  "ok": true,
+  "count": 72,
+  "openLicencesOnly": true,
+  "uniqueMd5": true,
+  "minDhashHamming": 15,
+  "minDhashPair": [
+    "02-3",
+    "12-1"
+  ],
+  "sharpnessMedian": 3059.0,
+  "sharpnessMin": 289.7,
+  "below100Sharpness": [],
+  "issues": [],
+  "entries": [
+    {
+      "id": "01-1",
+      "src": "photos/01_1.jpg",
+      "size": "1600x1081",
+      "md5": "ab18ee968b82125ad84f13c354c7b8ec",
+      "dhash": "e3c692aa4b4dd2f3",
+      "sharpness": 626.3,
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Birds_at_Bhigwan_19.jpg"
+    },
+    {
+      "id": "01-2",
+      "src": "photos/01_2.jpg",
+      "size": "1600x858",
+      "md5": "81a93c38b0c881f7fe88621f823206ff",
+      "dhash": "941129974e623136",
+      "sharpness": 2480.0,
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Birds_at_Bhigwan_07.jpg"
+    },
+    {
+      "id": "01-3",
+      "src": "photos/01_3.jpg",
+      "size": "1600x642",
+      "md5": "377eaa1de35e9465d2118a7314a93e7a",
+      "dhash": "b8f56c9bd3d393f9",
+      "sharpness": 2811.9,
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Birds_at_Bhigwan_20.jpg"
+    },
+    {
+      "id": "01-4",
+      "src": "photos/01_4.jpg",
+      "size": "1600x900",
+      "md5": "9b796b7263e286cd732a540699cacbc9",
+      "dhash": "fffde264495424a6",
+      "sharpness": 409.3,
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Flamingoes_of_Bhigwan.jpg"
+    },
+    {
+      "id": "01-5",
+      "src": "photos/01_5.jpg",
+      "size": "1600x1066",
+      "md5": "c6a4ce3f088c2ab7c5cd8d2b9b0cd269",
+      "dhash": "e0e090d0c4b4b4e3",
+      "sharpness": 1600.8,
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Birds_at_Bhigwan_13.jpg"
+    },
+    {
+      "id": "01-6",
+      "src": "photos/01_6.jpg",
+      "size": "1600x1066",
+      "md5": "2242e33e418d368647ca5c21f27a6c1e",
+      "dhash": "0000058921212121",
+      "sharpness": 351.5,
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Wetland,_Bhigwan,_Solapur.jpg"
+    },
+    {
+      "id": "02-1",
+      "src": "photos/02_1.jpg",
+      "size": "1600x1067",
+      "md5": "11e3fe5f01acde3e9019d84307a2313a",
+      "dhash": "69787476767278fc",
+      "sharpness": 16576.1,
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Bamboo-Lined_Forest_Trail_in_Tadoba_Andhari_National_Park.jpg"
+    },
+    {
+      "id": "02-2",
+      "src": "photos/02_2.jpg",
+      "size": "1600x1067",
+      "md5": "4ce08b5d6a5d570b6e40ea5b257d6303",
+      "dhash": "f1d8d39398303030",
+      "sharpness": 3775.8,
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Bengal_tiger_at_Tadoba_Andhari_Tiger_Reserve,_Maharashtra,_India.jpg"
+    },
+    {
+      "id": "02-3",
+      "src": "photos/02_3.jpg",
+      "size": "1600x1067",
+      "md5": "a8f907a770e91eed534d8b0f3da47b30",
+      "dhash": "f0f0f0e8d8dcf8f8",
+      "sharpness": 896.1,
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Sub-adult_Bengal_tiger_hiding_in_the_dry_grassland_habitat_of_Tadoba-Andhari_Tiger_Reserve.jpg"
+    },
+    {
+      "id": "02-4",
+      "src": "photos/02_4.jpg",
+      "size": "1600x973",
+      "md5": "2657fe85a94a43bdb39a7aebb81bcd57",
+      "dhash": "6729934f7976276f",
+      "sharpness": 17132.8,
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Leopard_at_Tadoba.jpg"
+    },
+    {
+      "id": "02-5",
+      "src": "photos/02_5.jpg",
+      "size": "1600x1200",
+      "md5": "7c6f2b9f42ba3f13c39cf21575f4024e",
+      "dhash": "61691934bccc52f6",
+      "sharpness": 1976.4,
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Bengal_Tiger_Panthera_tigris_tigris_DSCN2181_04.jpg"
+    },
+    {
+      "id": "02-6",
+      "src": "photos/02_6.jpg",
+      "size": "1600x1068",
+      "md5": "a58bad58fdcb1b0ae4b738055bc74027",
+      "dhash": "c8904c1834109828",
+      "sharpness": 947.8,
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Tiger_Zari_kolsa_tadoba_(1).jpg"
+    },
+    {
+      "id": "03-1",
+      "src": "photos/03_1.jpg",
+      "size": "1600x1200",
+      "md5": "08524a98a75a7341d5ea848fb65a5ab3",
+      "dhash": "0000e784e8fcf84c",
+      "sharpness": 2276.1,
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Lonar_Crater_seen_from_above.jpg"
+    },
+    {
+      "id": "03-2",
+      "src": "photos/03_2.jpg",
+      "size": "1600x1200",
+      "md5": "353a3fa5a7f406fb7ca5733e6bba991b",
+      "dhash": "fefefffcff7f1a0e",
+      "sharpness": 1265.5,
+      "license": "CC0",
+      "source": "https://commons.wikimedia.org/wiki/File:Lonar_Lake_view.jpg"
+    },
+    {
+      "id": "03-3",
+      "src": "photos/03_3.jpg",
+      "size": "1600x1067",
+      "md5": "06f7a75f18eb4db11a8cd259885a4e12",
+      "dhash": "e6e59182e0834638",
+      "sharpness": 4253.5,
+      "license": "CC0",
+      "source": "https://commons.wikimedia.org/wiki/File:Gomukh_Temple,_Lonar_Lake,_Maharashtra,_India-14.jpg"
+    },
+    {
+      "id": "03-4",
+      "src": "photos/03_4.jpg",
+      "size": "1600x1200",
+      "md5": "15e4415a9ba63d09f4075aaaab378a37",
+      "dhash": "632b5b5b32f86d2d",
+      "sharpness": 2564.8,
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Temple_Complex_at_Lonar_Crater_3.jpg"
+    },
+    {
+      "id": "03-5",
+      "src": "photos/03_5.jpg",
+      "size": "1600x1067",
+      "md5": "2201b2efd10533b5d0e90d0f5c5412c1",
+      "dhash": "be363fececf878fa",
+      "sharpness": 3463.8,
+      "license": "CC0",
+      "source": "https://commons.wikimedia.org/wiki/File:Gomukh_Temple,_Lonar_Lake,_Maharashtra,_India-29.jpg"
+    },
+    {
+      "id": "03-6",
+      "src": "photos/03_6.jpg",
+      "size": "1600x1067",
+      "md5": "b41d8a030d4902e14cf65129e6164a91",
+      "dhash": "fcfb80c0810145c7",
+      "sharpness": 1862.8,
+      "license": "CC0",
+      "source": "https://commons.wikimedia.org/wiki/File:Lonar_Crater_Lake,_Maharashtra,_India-13.jpg"
+    },
+    {
+      "id": "04-1",
+      "src": "photos/04_1.jpg",
+      "size": "1600x902",
+      "md5": "dab114f3ac04f2c6acea7b6b89d8c6aa",
+      "dhash": "68ccc8027070e0ec",
+      "sharpness": 3742.4,
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Chikhaldara.jpg"
+    },
+    {
+      "id": "04-2",
+      "src": "photos/04_2.jpg",
+      "size": "1600x940",
+      "md5": "868ff4c80dee1c5a2bb583f69daf8764",
+      "dhash": "b48404c0e9808080",
+      "sharpness": 2396.8,
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Reflection_in_chikhaldara_Maharashtra.jpg"
+    },
+    {
+      "id": "04-3",
+      "src": "photos/04_3.jpg",
+      "size": "1600x1200",
+      "md5": "623c61299031294f70a75d75747331e7",
+      "dhash": "f25e45b018f0cb0f",
+      "sharpness": 8812.1,
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Minor_dam_near_Chikhaldara.jpg"
+    },
+    {
+      "id": "04-4",
+      "src": "photos/04_4.jpg",
+      "size": "1600x902",
+      "md5": "786645183b9cac8a450ef1b89a97e630",
+      "dhash": "fcd9136128293836",
+      "sharpness": 2612.8,
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Chikhaldara-Paratwada_Road.jpg"
+    },
+    {
+      "id": "04-5",
+      "src": "photos/04_5.jpg",
+      "size": "1600x900",
+      "md5": "b3c992bf16aac60c47de5e4068b0db3e",
+      "dhash": "77cf96b078fc6665",
+      "sharpness": 9651.8,
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Weir_on_River.jpg"
+    },
+    {
+      "id": "04-6",
+      "src": "photos/04_6.jpg",
+      "size": "1024x768",
+      "md5": "17d5ecb7aaa69d4bf2c1eb17ee917acf",
+      "dhash": "c3c3050098828290",
+      "sharpness": 2431.4,
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:MTDC_Resort_Chikhaldara_-_panoramio.jpg"
+    },
+    {
+      "id": "05-1",
+      "src": "photos/05_1.jpg",
+      "size": "1598x1200",
+      "md5": "4b1e3db1a37d0c43f1751b2dadfd9d81",
+      "dhash": "e1242005ad6ce4a6",
+      "sharpness": 10846.0,
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Matheran_In_Clouds.jpg"
+    },
+    {
+      "id": "05-2",
+      "src": "photos/05_2.jpg",
+      "size": "1600x1200",
+      "md5": "4ab2e23625217d0d24f40437326134dc",
+      "dhash": "2091830021320406",
+      "sharpness": 1144.8,
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:One_Tree_Hill_Point,_Matheran_.jpg"
+    },
+    {
+      "id": "05-3",
+      "src": "photos/05_3.jpg",
+      "size": "1600x1067",
+      "md5": "73af3e69993083844af0f3d6cd33e089",
+      "dhash": "7c4c43cac5cf8cdc",
+      "sharpness": 11803.1,
+      "license": "CC BY-SA 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:The_toy_train_of_Matheran_(52790254454).jpg"
+    },
+    {
+      "id": "05-4",
+      "src": "photos/05_4.jpg",
+      "size": "1600x900",
+      "md5": "9855b04322e65ccc8748f03056298ed2",
+      "dhash": "f563f33432f8ecee",
+      "sharpness": 14913.5,
+      "license": "CC0",
+      "source": "https://commons.wikimedia.org/wiki/File:MHR_track_between_Aman_Lodge_and_Matheran.jpg"
+    },
+    {
+      "id": "05-5",
+      "src": "photos/05_5.jpg",
+      "size": "1598x1200",
+      "md5": "bccf22f2953ff4456e7d2fa16e14d387",
+      "dhash": "0eacd7c1d99b93a4",
+      "sharpness": 7549.2,
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:View_of_Neral_from_Matheran.jpg"
+    },
+    {
+      "id": "05-6",
+      "src": "photos/05_6.jpg",
+      "size": "1600x1200",
+      "md5": "c323f0bef1b9bc0a1fd3c9775e4ebd6b",
+      "dhash": "7cd8e0e0f0f0f6e6",
+      "sharpness": 6886.5,
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Matheran_Valley_Landscape_December_2025.jpg"
+    },
+    {
+      "id": "06-1",
+      "src": "photos/06_1.jpg",
+      "size": "1600x1200",
+      "md5": "dff8bfbbbf82763e6120d98f5c5f9680",
+      "dhash": "e0f2f67099db5b43",
+      "sharpness": 4958.2,
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Awesome_waterfall.jpg"
+    },
+    {
+      "id": "06-2",
+      "src": "photos/06_2.jpg",
+      "size": "1600x1184",
+      "md5": "a109d635fe8bb3567f815f008c26b9ea",
+      "dhash": "99f9f2fce5febc8f",
+      "sharpness": 2427.0,
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Aerial_view,_Western_Ghats,_Malshej_Ghat,_Maharashtra_(2016).jpg"
+    },
+    {
+      "id": "06-3",
+      "src": "photos/06_3.jpg",
+      "size": "1600x1067",
+      "md5": "025b49fac0b446ee2cfebb3f3d758dda",
+      "dhash": "f96a1b0bda978100",
+      "sharpness": 7508.7,
+      "license": "CC BY-SA 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Along_Malshej_Ghat_(51546335250).jpg"
+    },
+    {
+      "id": "06-4",
+      "src": "photos/06_4.jpg",
+      "size": "1600x900",
+      "md5": "5c9fcfa7db58c31d9ba21f227d0959e2",
+      "dhash": "fdf9c2ce34bdb2e6",
+      "sharpness": 1168.1,
+      "license": "CC BY-SA 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:View_from_Malshej_Ghat_(11563534743).jpg"
+    },
+    {
+      "id": "06-5",
+      "src": "photos/06_5.jpg",
+      "size": "1600x800",
+      "md5": "c5777f65dc1497d90f778598a0a4b0a1",
+      "dhash": "fefdb190d1d1b0f8",
+      "sharpness": 990.8,
+      "license": "CC BY 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Pipalgaon_dam,_Malshej_-_panoramio.jpg"
+    },
+    {
+      "id": "06-6",
+      "src": "photos/06_6.jpg",
+      "size": "1600x900",
+      "md5": "e381b6a7456ea7073c702b69e0af2200",
+      "dhash": "cb6c878bdb28b81a",
+      "sharpness": 1440.8,
+      "license": "CC BY-SA 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Kokan_Kada_viewed_from_Malshej_Ghat_(11563404825).jpg"
+    },
+    {
+      "id": "07-1",
+      "src": "photos/07_1.jpg",
+      "size": "1600x899",
+      "md5": "2d28a836836d45f8a97ec4b69f589a0f",
+      "dhash": "c3d9a2e7f4f65cf8",
+      "sharpness": 11040.0,
+      "license": "CC BY-SA 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:..._along_Amboli_Ghat_(22012358204).jpg"
+    },
+    {
+      "id": "07-2",
+      "src": "photos/07_2.jpg",
+      "size": "1600x900",
+      "md5": "ee85a1ae822fba56011560d329bd9af5",
+      "dhash": "7070b0f170cad919",
+      "sharpness": 6577.3,
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Amboli_Waterfall,Sindhudurg.jpg"
+    },
+    {
+      "id": "07-3",
+      "src": "photos/07_3.jpg",
+      "size": "1600x1200",
+      "md5": "c742acec93cd00a1fd89f8c4679cd5eb",
+      "dhash": "d4a86896a311160f",
+      "sharpness": 3483.7,
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Shirgaonkar_Point,_Amboli_2.jpg"
+    },
+    {
+      "id": "07-4",
+      "src": "photos/07_4.jpg",
+      "size": "1600x1067",
+      "md5": "888f8ba08ee635f2eba6abda3aae8f00",
+      "dhash": "18a8b1f0c8ccf2f0",
+      "sharpness": 3660.4,
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Amboli_hill_station,_Western_Ghats,_Maharashtra_(2013).jpg"
+    },
+    {
+      "id": "07-5",
+      "src": "photos/07_5.jpg",
+      "size": "1600x1200",
+      "md5": "a5fe9b8224e342cd6a75f1758d90c4e8",
+      "dhash": "92942c9cc8307090",
+      "sharpness": 325.3,
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Distant_view_of_a_road,_Western_Ghats,_Amboli_Ghat,_Maharashtra_(2013).jpg"
+    },
+    {
+      "id": "07-6",
+      "src": "photos/07_6.jpg",
+      "size": "1600x1200",
+      "md5": "825aa99360cec5818075877f1f222a93",
+      "dhash": "fdfefff77feff030",
+      "sharpness": 1175.1,
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Amboli_in_western_ghat1.jpg"
+    },
+    {
+      "id": "08-1",
+      "src": "photos/08_1.jpg",
+      "size": "1600x1036",
+      "md5": "f2917e66bb5f6f75a3d10ec87c2a68d1",
+      "dhash": "dbf4ce3af4843e69",
+      "sharpness": 6110.6,
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Thoseghar_Falls1.jpg"
+    },
+    {
+      "id": "08-2",
+      "src": "photos/08_2.jpg",
+      "size": "1600x1200",
+      "md5": "8a455f4346112cb7ada84f40cbcc1962",
+      "dhash": "1cb63f1b334664ab",
+      "sharpness": 10979.4,
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Thoseghar_Falls.jpg"
+    },
+    {
+      "id": "08-3",
+      "src": "photos/08_3.jpg",
+      "size": "1600x1200",
+      "md5": "9257255d38f821bc7d8ed9f3fb76546c",
+      "dhash": "c3b618d931f0f0b2",
+      "sharpness": 9183.1,
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Thoseghar_Falls_on_the_top_4.jpg"
+    },
+    {
+      "id": "08-4",
+      "src": "photos/08_4.jpg",
+      "size": "1600x900",
+      "md5": "c8806eea9c41ae9f242ec5651097ab08",
+      "dhash": "fcfcecfd6d2e3e7d",
+      "sharpness": 8950.2,
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:ThosegharWaterfallsSatara.jpg"
+    },
+    {
+      "id": "08-5",
+      "src": "photos/08_5.jpg",
+      "size": "1600x1200",
+      "md5": "23aeebdc6653a9221be59fa37b119a23",
+      "dhash": "74361616162c8e8e",
+      "sharpness": 6458.1,
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E0%B2%A4%E0%B3%8B%E0%B2%B6%E0%B3%86%E0%B2%98%E0%B2%B0%E0%B3%8D_%E0%B2%9C%E0%B2%B2%E0%B2%AA%E0%B2%BE%E0%B2%A4.JPG"
+    },
+    {
+      "id": "08-6",
+      "src": "photos/08_6.jpg",
+      "size": "800x1200",
+      "md5": "f6f1bda4326a55011d08961509d95d97",
+      "dhash": "0c0c143662db1555",
+      "sharpness": 311.6,
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:ThosegharFall1.jpg"
+    },
+    {
+      "id": "09-1",
+      "src": "photos/09_1.jpg",
+      "size": "1600x900",
+      "md5": "17c69786f925b6ddb5dace231061338a",
+      "dhash": "2006c69c1f1b0da6",
+      "sharpness": 10349.1,
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Kaas_Plateu,Satara,India.jpg"
+    },
+    {
+      "id": "09-2",
+      "src": "photos/09_2.jpg",
+      "size": "1600x900",
+      "md5": "19d105fc689b026ee2a05879411676a7",
+      "dhash": "49131c602aa6a6d3",
+      "sharpness": 872.8,
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Flowers_valley_of_Kaas_Plateu,Satara,India.jpg"
+    },
+    {
+      "id": "09-3",
+      "src": "photos/09_3.jpg",
+      "size": "1600x1067",
+      "md5": "55b681faecd000652bbae79e5275ab28",
+      "dhash": "b92181c6878e4463",
+      "sharpness": 4017.8,
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Law%27s_balsam,_Kaas_plateau_02.jpg"
+    },
+    {
+      "id": "09-4",
+      "src": "photos/09_4.jpg",
+      "size": "1600x1200",
+      "md5": "59d42af5fa8f7764de051f4f9e65aaeb",
+      "dhash": "a0200000c3686ec5",
+      "sharpness": 578.7,
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Kaaspathar.jpg"
+    },
+    {
+      "id": "09-5",
+      "src": "photos/09_5.jpg",
+      "size": "1600x1200",
+      "md5": "c1278239cbfe4fc3388ca54bf705b2c8",
+      "dhash": "f0e29098984d0cac",
+      "sharpness": 4596.7,
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Lonely_trail_kaas_lake.jpg"
+    },
+    {
+      "id": "09-6",
+      "src": "photos/09_6.jpg",
+      "size": "1600x1200",
+      "md5": "8ee545ba4c21daa7d061b02c3cfb6c6b",
+      "dhash": "6e37f1fe607c34d3",
+      "sharpness": 566.0,
+      "license": "CC BY-SA 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Lake_on_Kas_plateau_(2901575049).jpg"
+    },
+    {
+      "id": "10-1",
+      "src": "photos/10_1.jpg",
+      "size": "1250x1200",
+      "md5": "a44dcb43240a5f949a86e6fca895d91f",
+      "dhash": "0b1b96aecceeceb6",
+      "sharpness": 6626.2,
+      "license": "CC BY 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Ajanta,_grotta_19,_chaitya_del_V_secolo_dc._,_esterno_04,0.jpg"
+    },
+    {
+      "id": "10-2",
+      "src": "photos/10_2.jpg",
+      "size": "1600x1067",
+      "md5": "97d0b8cfd42b234cd877330b1d4b16ca",
+      "dhash": "e4eafab0f0706260",
+      "sharpness": 2589.3,
+      "license": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:013_Cave_19,_Buddha_Meditating_(33535639164).jpg"
+    },
+    {
+      "id": "10-3",
+      "src": "photos/10_3.jpg",
+      "size": "1600x1067",
+      "md5": "7d9620d38f815d7bf1371e5f6c53ed23",
+      "dhash": "b0d2dcd8fadac072",
+      "sharpness": 1039.7,
+      "license": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:018_Cave_16,_Bodhisattva_Painting_(34141156892).jpg"
+    },
+    {
+      "id": "10-4",
+      "src": "photos/10_4.jpg",
+      "size": "1600x1067",
+      "md5": "c4e6c8bf40109342c619351994271349",
+      "dhash": "c4f6f2f474b43038",
+      "sharpness": 1871.2,
+      "license": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:044_Cave_2,_Paintings_and_Pillar_(34149165821).jpg"
+    },
+    {
+      "id": "10-5",
+      "src": "photos/10_5.jpg",
+      "size": "1600x1067",
+      "md5": "6cd38b096bc92476e376656c71817fe2",
+      "dhash": "c05cfce55359e071",
+      "sharpness": 6626.0,
+      "license": "CC0",
+      "source": "https://commons.wikimedia.org/wiki/File:Ajanta_Caves_Exterior_View-02.jpg"
+    },
+    {
+      "id": "10-6",
+      "src": "photos/10_6.jpg",
+      "size": "1600x1067",
+      "md5": "f60685a2e0103e5e5d1955d705b2f4ab",
+      "dhash": "93f2e9b393f9b1f0",
+      "sharpness": 3109.3,
+      "license": "CC BY 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Chaitya_Griha_of_Cave_no_19,_Ajanta_Group_of_Caves,_Maharashtra,_India_01.jpg"
+    },
+    {
+      "id": "11-1",
+      "src": "photos/11_1.jpg",
+      "size": "1600x923",
+      "md5": "ef4725a360201e3a6016ebd34c2dd09a",
+      "dhash": "3cf1e6aaea8324e6",
+      "sharpness": 8637.1,
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Lake_RatanGad.jpg"
+    },
+    {
+      "id": "11-2",
+      "src": "photos/11_2.jpg",
+      "size": "1600x1200",
+      "md5": "85f24a771f61f1116646864780656c69",
+      "dhash": "c8efeff2b3c1aa80",
+      "sharpness": 6296.5,
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Bhandardara.jpg"
+    },
+    {
+      "id": "11-3",
+      "src": "photos/11_3.jpg",
+      "size": "1600x1067",
+      "md5": "c0b6062f6b7e5a3fc57fe28f8c721f97",
+      "dhash": "7236f4616dfdd0c1",
+      "sharpness": 3243.9,
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Wilson_Dam_bhandardara.JPG"
+    },
+    {
+      "id": "11-4",
+      "src": "photos/11_4.jpg",
+      "size": "1600x1067",
+      "md5": "6d4b705473f5f35f96c91d0d54325f3a",
+      "dhash": "b0d0d0f170b1a3cc",
+      "sharpness": 1686.8,
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Arthur_Lake.jpg"
+    },
+    {
+      "id": "11-5",
+      "src": "photos/11_5.jpg",
+      "size": "1600x900",
+      "md5": "910695e0c9c9c20369f1797683b529df",
+      "dhash": "010121c6a494d8d8",
+      "sharpness": 3415.4,
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Willson%27s_dam.jpg"
+    },
+    {
+      "id": "11-6",
+      "src": "photos/11_6.jpg",
+      "size": "1600x1200",
+      "md5": "6a2e850398e5408a5531e2c793c8ad4c",
+      "dhash": "888f2121070d09a1",
+      "sharpness": 1083.4,
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Kalsubai,_Western_Ghats.jpg"
+    },
+    {
+      "id": "12-1",
+      "src": "photos/12_1.jpg",
+      "size": "1600x1067",
+      "md5": "94f77bf88432ee7d701e3b311f81cbe5",
+      "dhash": "fabe66e8f8e4faf8",
+      "sharpness": 2419.1,
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Aare_Ware_Beach.jpg"
+    },
+    {
+      "id": "12-2",
+      "src": "photos/12_2.jpg",
+      "size": "1600x1067",
+      "md5": "1d06af6a16cc2e8ba4741b03c793d033",
+      "dhash": "98c430404a40f8f0",
+      "sharpness": 3059.0,
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:The_Konkan_backwaters_at_Aare_Ware,_Maharashtra.jpg"
+    },
+    {
+      "id": "12-3",
+      "src": "photos/12_3.jpg",
+      "size": "1600x900",
+      "md5": "9db48f3c3eb53656534f061e30f37ea4",
+      "dhash": "590c26dad8b09804",
+      "sharpness": 289.7,
+      "license": "CC BY 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Sunset_At_Warey_Beach_(125145039).jpeg"
+    },
+    {
+      "id": "12-4",
+      "src": "photos/12_4.jpg",
+      "size": "1600x1200",
+      "md5": "01e82106f94bf699fb0ddc855ac484fd",
+      "dhash": "03273f3c59cfa1a0",
+      "sharpness": 1481.7,
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Beach_in_Ratnagiri.jpg"
+    },
+    {
+      "id": "12-5",
+      "src": "photos/12_5.jpg",
+      "size": "1600x1067",
+      "md5": "b612857b862a7ea3637f846637154584",
+      "dhash": "02dcf0eccccee0f8",
+      "sharpness": 598.1,
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Ganesh_Gule_Beach_Ratnagiri.jpg"
+    },
+    {
+      "id": "12-6",
+      "src": "photos/12_6.jpg",
+      "size": "1600x714",
+      "md5": "805c30e0c7d9e22cf9a48c027a394323",
+      "dhash": "e0c24667cff83e86",
+      "sharpness": 5219.8,
+      "license": "CC BY 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Ratnagiri,_Velneshwar_-_panoramio_(76).jpg"
+    }
+  ]
+}

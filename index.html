@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SOLIVAGENT — Twelve places, one year</title>
+  <meta name="description" content="A cinematic journey through twelve destinations in Maharashtra. A 2027 travel journal to explore, plan and remember." />
+  <meta name="theme-color" content="#182923" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23182923'/%3E%3Ccircle cx='32' cy='32' r='16' fill='none' stroke='%23d6a15a' stroke-width='1.8'/%3E%3Ccircle cx='32' cy='32' r='6' fill='%23d97858'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=DM+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="book.css" />
+  <link rel="stylesheet" href="postcard-studio.css" />
+</head>
+<body>
+  <header class="hud" id="hud" data-mode="film">
+    <a class="hud__brand" href="#top" aria-label="SOLIVAGENT — back to January">
+      <b>SOLIVAGENT</b><i>2027</i>
+    </a>
+    <div class="hud__now" id="hudNow"><span class="hud__no" id="hudNo">01</span><span id="hudPlace">Bhigwan Backwaters</span></div>
+    <div class="hud__right">
+      <nav class="hud__nav" aria-label="Sections">
+        <a href="#the-year">The year</a>
+        <a href="#atlas">Atlas</a>
+        <a href="#my-year">My travel book</a>
+        <a href="#postcard-studio">Postcard Studio</a>
+      </nav>
+      <span class="hud__clock" id="hudClock">06:00</span>
+      <button class="hud__sound" id="soundBtn" type="button" aria-pressed="false" aria-label="Toggle film sound">
+        <span class="hud__eq" aria-hidden="true"><i></i><i></i><i></i></span>
+        <span id="soundLabel">Sound off</span>
+      </button>
+    </div>
+  </header>
+
+  <main id="top">
+    <div class="progress" aria-hidden="true"><span class="progress__fill" id="progressFill"></span></div>
+
+    <section class="journey" id="journey" aria-label="The film, controlled by scrolling">
+      <div class="stage" id="stage">
+        <canvas class="stage__ambience" id="ambience" width="160" height="90" aria-hidden="true"></canvas>
+        <div class="stage__veil" aria-hidden="true"></div>
+        <div class="stage__motes" id="motes" aria-hidden="true"></div>
+
+        <div class="stage__lead" id="intro">
+          <p class="eyebrow">A YEAR IN TWELVE PLACES</p>
+          <h1>Twelve places.<br /><em>One year.</em></h1>
+          <p class="stage__leadSub">A cinematic passage through Maharashtra, from the first light on Bhigwan's water to the last light on Aare-Ware's shore.</p>
+          <p class="stage__cue" id="hint">Scroll to travel <span aria-hidden="true">↓</span></p>
+        </div>
+
+        <div class="stage__layout" id="stageLayout">
+          <div class="print">
+            <div class="film-window" id="filmWindow">
+              <canvas class="film-window__canvas" id="canvas" aria-label="A continuous cinematic journey through Maharashtra"></canvas>
+              <div class="stage__loading" id="loading" role="status" aria-live="polite"><span class="loading__pulse"></span></div>
+            </div>
+            <div class="sunarc" aria-hidden="true"><span class="sunarc__dot" id="sunDot"></span></div>
+          </div>
+
+          <aside class="chapter" aria-label="Current destination" aria-live="polite">
+            <span class="chapter__num" id="chNum">01</span>
+            <div class="chapter__text" id="chapterText">
+              <p class="eyebrow" id="chMonth">JANUARY · WINTER</p>
+              <h2 class="chapter__name" id="chName">Bhigwan Backwaters</h2>
+              <p class="chapter__marathi" id="chMarathi">भीगवण बॅकवॉटर्स</p>
+              <p class="chapter__summary" id="chSummary"></p>
+              <p class="chapter__place" id="chRegion"></p>
+            </div>
+            <div class="chapter__slideshow" id="chapterSlideshow" aria-label="Photographs of this place">
+              <img class="chapter__slide is-on" id="chSlideA" alt="" />
+              <img class="chapter__slide" id="chSlideB" alt="" />
+              <div class="chapter__dots" id="chDots"></div>
+            </div>
+            <div class="chapter__actions">
+              <button class="link" id="chapterOpen" type="button">Open this place <span aria-hidden="true">→</span></button>
+              <button class="link link--muted" id="chapterGallery" type="button">View photographs <span aria-hidden="true">↗</span></button>
+              <button class="link link--muted" id="chapterSave" type="button">Add to my 2027 <span aria-hidden="true">+</span></button>
+            </div>
+          </aside>
+        </div>
+
+        <nav class="months" id="months" aria-label="Jump to a month">
+          <span class="months__glow" id="monthsGlow" aria-hidden="true"></span>
+        </nav>
+      </div>
+    </section>
+
+    <section class="the-year" id="the-year" aria-labelledby="yearTitle">
+      <div class="the-year__head reveal">
+        <p class="eyebrow">THE YEAR</p>
+        <h2 id="yearTitle">Twelve places, <em>one season at a time.</em></h2>
+        <p class="the-year__lede">From winter flamingos to the last Konkan light — choose where you want to go, then open a place for its story and photographs.</p>
+      </div>
+      <div class="season-filters reveal" id="seasonFilters" role="group" aria-label="Filter by season"></div>
+      <div class="year-grid" id="yearGrid"></div>
+    </section>
+
+    <section class="atlas" id="atlas" aria-labelledby="atlasTitle">
+      <div class="atlas__head reveal">
+        <p class="eyebrow">THE ATLAS</p>
+        <h2 id="atlasTitle">Across Maharashtra.</h2>
+      </div>
+      <div class="atlas__layout">
+        <figure class="atlas__figure reveal">
+          <svg class="atlas__svg" viewBox="0 0 600 510" role="img" aria-label="Map of Maharashtra with the twelve journey destinations">
+            <path class="atlas__shape" id="atlasShape"></path>
+            <path class="atlas__route" id="atlasRoute"></path>
+            <g id="atlasMarkers"></g>
+          </svg>
+          <figcaption id="atlasCaption"></figcaption>
+        </figure>
+        <ol class="atlas__list reveal" id="atlasList"></ol>
+      </div>
+    </section>
+
+    <section class="book-section" id="my-year" aria-labelledby="myYearTitle">
+      <div class="book-section__head reveal">
+        <p class="eyebrow">THE SOLIVAGENT TRAVEL BOOK</p>
+        <h2 id="myYearTitle">My 2027 — <em>a year of journeys.</em></h2>
+        <p class="book-section__lede">One book. Twelve destinations. A thousand memories. Personalise the cover, open it, and turn through your year — every place, photograph, plan and note lives together here. Send a piece of it from the Postcard Studio.</p>
+      </div>
+      <div class="book-root" id="bookRoot"></div>
+    </section>
+
+    <section class="studio-section" id="postcard-studio" aria-labelledby="studioTitle">
+      <div class="studio-root" id="postcardStudioRoot"></div>
+    </section>
+
+    <section class="closing" id="closing" aria-labelledby="closingTitle">
+      <img class="closing__image" id="closingImage" alt="The last light of the day on Aare-Ware Beach" loading="lazy" />
+      <div class="closing__veil" aria-hidden="true"></div>
+      <div class="closing__content reveal">
+        <p class="eyebrow">DECEMBER · 18:00 · AARE-WARE</p>
+        <h2 id="closingTitle">The last light.<br /><em>The start of your year.</em></h2>
+        <div class="closing__actions">
+          <a class="btn btn--light" href="#my-year">Open my travel book</a>
+          <a class="btn btn--ghost" href="#top">Back to January</a>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="footer__top">
+        <div class="footer__brand">SOLIVAGENT</div>
+        <p>Twelve destinations. One year. A thousand possible memories.</p>
+      </div>
+      <details class="credits">
+        <summary>Photography credits &amp; licences</summary>
+        <div class="credits__grid" id="creditsGrid"></div>
+      </details>
+      <p class="footer__meta">Maharashtra, India · 06:00 to 18:00 · January to December</p>
+    </footer>
+  </main>
+
+  <dialog class="sheet" id="placeDialog" aria-label="Destination details">
+    <button class="sheet__close" id="closePlace" type="button" aria-label="Close">✕</button>
+    <div class="sheet__media" id="sheetMedia">
+      <img class="sheet__slide is-on" id="sheetImgA" alt="" />
+      <img class="sheet__slide" id="sheetImgB" alt="" />
+      <div class="sheet__dots" id="sheetDots"></div>
+    </div>
+    <div class="sheet__body">
+      <p class="eyebrow" id="sheetKicker"></p>
+      <h2 class="sheet__name" id="sheetName"></h2>
+      <p class="sheet__marathi" id="sheetMarathi"></p>
+      <p class="sheet__summary" id="sheetSummary"></p>
+      <dl class="sheet__facts">
+        <div><dt>District</dt><dd id="sheetRegion"></dd></div>
+        <div><dt>Best time</dt><dd id="sheetBest"></dd></div>
+        <div><dt>Time needed</dt><dd id="sheetDuration"></dd></div>
+        <div><dt>Getting there</dt><dd id="sheetReach"></dd></div>
+        <div><dt>Good to know</dt><dd id="sheetTips"></dd></div>
+      </dl>
+      <div class="sheet__thumbs" id="sheetThumbs" role="group" aria-label="Six photographs of this place"></div>
+      <div class="sheet__estimate" id="sheetEstimate"></div>
+      <div class="sheet__plan">
+        <label class="sheet__dateField" for="sheetDate"><span>Date of visit (2027)</span><input type="date" id="sheetDate" min="2027-01-01" max="2027-12-31" /></label>
+        <button class="sheet__notesLink" type="button" id="sheetNotes">My personal notes <span aria-hidden="true">→</span></button>
+      </div>
+      <p class="sheet__credit" id="sheetCredit"></p>
+      <div class="sheet__actions">
+        <button class="btn btn--dark" type="button" id="sheetSave">Add to my 2027</button>
+        <button class="btn btn--outline" type="button" id="sheetVisited">Mark visited</button>
+        <button class="btn btn--outline" type="button" id="sheetOpenBook">Open in my book →</button>
+        <a class="link" id="sheetMap" href="#" target="_blank" rel="noopener noreferrer">Map ↗</a>
+      </div>
+    </div>
+  </dialog>
+
+  <dialog class="lightbox" id="lightbox" aria-label="Photograph viewer">
+    <button class="lightbox__close" id="lightboxClose" type="button" aria-label="Close viewer">✕</button>
+    <button class="lightbox__nav lightbox__nav--prev" id="lightboxPrev" type="button" aria-label="Previous photograph">‹</button>
+    <figure class="lightbox__figure">
+      <img class="lightbox__img" id="lightboxImg" alt="" />
+      <figcaption class="lightbox__caption"><span id="lightboxTitle"></span><span id="lightboxCredit"></span><span id="lightboxCount"></span></figcaption>
+    </figure>
+    <button class="lightbox__nav lightbox__nav--next" id="lightboxNext" type="button" aria-label="Next photograph">›</button>
+  </dialog>
+
+  <script src="data.js" defer></script>
+  <script src="gif-encoder.js" defer></script>
+  <script src="store.js" defer></script>
+  <script src="app.js" defer></script>
+  <script src="book.js" defer></script>
+  <script src="postcard-studio.js" defer></script>
+</body>
+</html>

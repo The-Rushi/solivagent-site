@@ -1,0 +1,16 @@
+{
+  "title": "SOLIVAGENT",
+  "subtitle": "One day across Maharashtra",
+  "count": 355,
+  "fps": 3,
+  "duration": 118.349,
+  "framePath": "frames_hd/f_%04d.webp",
+  "hdFramePath": "frames_hd/f_%04d.webp",
+  "sdFramePath": "frames/f_%04d.webp",
+  "lqFramePath": "frames_lq/f_%04d.webp",
+  "width": 1920,
+  "height": 1080,
+  "lqWidth": 480,
+  "lqHeight": 270,
+  "first": 1
+}
